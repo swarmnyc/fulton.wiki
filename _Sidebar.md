@@ -1,5 +1,4 @@
-- [Home](home)
-- Fulton-Cli
-    - [Get Started](https://github.com/swarmnyc/fulton/tree/master/fulton-cli)
-- Fulton-Server
-    - [Get Started](https://github.com/swarmnyc/fulton/tree/master/fulton-server)
+- [Home](./home)
+- [Fulton-Cli](https://github.com/swarmnyc/fulton/tree/master/fulton-cli)
+- [Fulton-Server](https://github.com/swarmnyc/fulton/tree/master/fulton-server)
+    - [Get Started](./server-get-started)
