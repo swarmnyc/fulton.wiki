@@ -79,7 +79,7 @@ export class TopDogApp extends FultonApp {
 }
 ```
 
-> See [Options](./service-options.html) for more information.
+> See [Options](./server-options) for more information.
 
 There are some examples to use options.
 
@@ -197,7 +197,7 @@ you can also use inversify container directly to get the object, for example,
 let myServiceA = this.container.get(MyServiceA);
 ```
 
-> See [DI](./service-features-di) for more information.
+> See [DI](./server-features-di) for more information.
 
 ## Tutorial 5 : Create Routers
 Fulton provider two types of routers. The first one is regular Router which is wrap Router of express in order to support the decorators of typescript. The second one is EntityRouter which provides default CRUD features for RESTFul and jsonapi.
@@ -284,7 +284,7 @@ export class TogDogApp extends FultonApp {
 }
 ```
 
-> See [Router](./service-features-router) for more information.
+> See [Router](./server-features-router) for more information.
 
 ## Tutorial 6 : Database operations
 Fulton uses [typeorm](http://typeorm.io) for its database orm package.
